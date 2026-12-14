@@ -11,7 +11,6 @@ venv/
 # Environment
 .env
 .env.*
-!.env.example
 
 # Data (raw binaries stay out; extracted .txt is versioned)
 data/raw/*.pdf

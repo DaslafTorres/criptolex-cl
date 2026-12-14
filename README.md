@@ -56,7 +56,8 @@ git clone https://github.com/DaslafTorres/criptolex-cl.git
 cd criptolex-cl
 uv sync
 
-cp .env.example .env   # add your GROQ_API_KEY
+# Optional: only needed for LLM answers. Every other setting has a default.
+printf 'GROQ_API_KEY=your_key_here\n' > .env
 
 uv run python -m criptolex.ingest   # download + extract official documents
 uv run python -m criptolex.chunk    # build data/processed/chunks.jsonl
